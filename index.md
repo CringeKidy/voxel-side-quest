@@ -1,15 +1,14 @@
-# Privacy policy
+---
+title: Voxel Side Quest
+---
+# Voxel Side Quest
 
-This is a small private tool. The owner of the Voxel Side Quest channels uses it to post their own videos to their own YouTube, Instagram and Facebook accounts. It is not offered to anyone else.
+Animated fights and quests that never go to plan.
 
-**What it uses:** the sign-ins, names and ID numbers of the owner's own accounts, and the videos, texts and status of their own posts.
+Watch on [YouTube](https://www.youtube.com/@VoxelSideQuest), [Instagram](https://www.instagram.com/voxelsidequest/) and [Facebook](https://www.facebook.com/1498466690021443).
 
-**What it does not do:** it collects no data about visitors, followers or other people. It has no advertising and no tracking, and it sells or shares nothing.
+## The posting tool
 
-**Where the data is:** on the owner's own computer, with the sign-ins encrypted. Videos and their texts are sent only to the platform they are posted on (YouTube, Instagram or Facebook).
+The apps claude-connector-for-yt (Google) and claude-connector-for-blueplace (Meta) belong to a small private tool. The owner of these channels uses it to upload and schedule their own videos on their own YouTube, Instagram and Facebook accounts. It asks for access to YouTube only to upload videos and to see, move or cancel scheduled ones. It is not offered to anyone else.
 
-**Deleting data:** the owner can remove the app's access in the settings of each account and delete the files on their computer. As nobody else's data is kept, there is nothing else to delete.
-
-**Questions:** send a message to the Facebook Page Voxel Side Quest Studio, https://www.facebook.com/1498466690021443
-
-Last changed: 30 December 2026
+[Privacy policy](/voxel-side-quest/privacy/) · [Terms of service](/voxel-side-quest/terms/)
