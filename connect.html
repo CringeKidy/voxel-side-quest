@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Voxel Side Quest</title>
+<p>Back to the program on this computer. If nothing happens, start the sign-in there again.</p>
+<script>
+  // The answer of Facebook goes only to the computer that opened this page, and only these three parts of it.
+  // The code in it works once, for minutes, and not without the app's secret, which is not here. The program checks "state".
+  const from = new URLSearchParams(location.search), to = new URLSearchParams();
+  for (const name of ['code', 'state', 'error']) if (from.has(name)) to.set(name, from.get(name));
+  if (to.has('state')) location.replace('http://localhost:8723/callback?' + to);
+</script>
+</html>
