@@ -1,11 +1,11 @@
 ---
-title: Voxel Side Quest
+title: Second Lantern Tales
 ---
-# Voxel Side Quest
+# Second Lantern Tales
 
 Animated fights and quests that never go to plan.
 
-Watch on [YouTube](https://www.youtube.com/@VoxelSideQuest), [Instagram](https://www.instagram.com/voxelsidequest/) and [Facebook](https://www.facebook.com/1498466690021443).
+Watch on [YouTube](https://www.youtube.com/@SecondLanternTales), [Instagram](https://www.instagram.com/secondlanterntales/) and [Facebook](https://www.facebook.com/1498466690021443).
 
 ## The posting tool
 
